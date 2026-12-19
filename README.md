@@ -115,6 +115,15 @@ Can two cells have the same surface and mean temperatures but different peak tem
 
 **Control with measured spectra.** A series pack was assembled numerically from six different LFP cells in BIT-EIS [5]. Cancellation was much weaker. A redistribution giving a peak difference of 284 µΩ on one group of sweeps gave 2,126 µΩ on another group from the same six cell labels.
 
+# Diagram
+
++-[R0]-+-[R1]-+-[R2]-+-[R3]-+-[R4]-+-[R5]-o V
+|      |      |      |      |      |
+|     ---    ---    ---    ---    ---
+|     --- C  --- C  --- C  --- C  --- C
+|      |      |      |      |      |
++------+------+------+------+------+------o GND
+
 ## 6. Relation to prior work and limits
 
 - Johnson noise thermometry and the relation between noise covariance and dissipated power are established [1, 2]. The inverse problem here asks how accurately individual temperatures can be recovered when the circuit is known.
