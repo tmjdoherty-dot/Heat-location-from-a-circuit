@@ -117,12 +117,8 @@ Can two cells have the same surface and mean temperatures but different peak tem
 
 # Diagram
 
-+-[R0]-+-[R1]-+-[R2]-+-[R3]-+-[R4]-+-[R5]-o V
-|      |      |      |      |      |
-|     ---    ---    ---    ---    ---
-|     --- C  --- C  --- C  --- C  --- C
-|      |      |      |      |      |
-+------+------+------+------+------+------o GND
+<img width="339" height="118" alt="image" src="https://github.com/user-attachments/assets/4c4f08c7-f1f0-46d6-af0c-f83ee6917b28" />
+
 
 ## 6. Relation to prior work and limits
 
